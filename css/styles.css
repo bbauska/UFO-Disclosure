@@ -78,3 +78,13 @@ p {
   left: 0;
   top: 0;
 }
+ul {
+  padding-left: 0;
+  margin-left: 0;
+  list-style-type: none;
+}
+
+ul li {
+  font-size: 70%;
+}
+
